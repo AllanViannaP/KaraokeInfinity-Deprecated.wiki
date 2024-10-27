@@ -4,8 +4,8 @@ In this section, we will configure your environment and project to set up the se
 
 If you do not have any environment configured to run PHP projects, please follow these steps:
 
-- [Linux](https://github.com/AllanViannaP/KaraokeInfinity/wiki/Linux-steps)
-- [Windows](https://github.com/AllanViannaP/KaraokeInfinity/wiki/Windows-steps)
+- [Linux](https://github.com/AllanViannaP/KaraokeInfinity/wiki/First-Steps#linux-development-environment-setup)
+- [Windows](https://github.com/AllanViannaP/KaraokeInfinity/wiki/First-Steps#windows-development-environment-setup)
 
 If you already have an environment configured, skip to the following step:
 
