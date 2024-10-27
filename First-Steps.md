@@ -1,5 +1,3 @@
-# First Steps
-
 In this section, we will configure your environment and project to set up the server.
 
 If you do not have any environment configured to run PHP projects, please follow these steps:
